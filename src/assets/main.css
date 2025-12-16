@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-slate-900 text-[14px] md:text-[15px] font-sans;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-md bg-soficom-red px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-soficom-red-light disabled:opacity-50;
+}
+
+.badge-status {
+  @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium;
+}
+
+
